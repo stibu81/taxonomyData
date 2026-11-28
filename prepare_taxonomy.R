@@ -31,26 +31,13 @@ taxonomy <- enrich_local_observed(
 taxonomy <- inherit_meta_data("taxonomy.csv")
 
 
-# create a taxonomy plot #####
+# create the index #####
 
-taxonomy <- read_taxonomy("taxonomy.csv")
-plot_taxonomy(taxonomy,
-              show = c(),
-              full_expand = c(),
-              focus = c(),
-              highlight = c(),
-              expand_rank = c("Gattung", "Art"),
-              show_images = TRUE,
-              image_size = "250"
-              )
+widget <- plot_taxonomy(
+  taxonomy,
+  expand_rank = c("Gattung", "Art"),
+  image_size = "250",
+  show_images = TRUE
+)
+save_taxonomy(widget, "index.html", title = "taxonomyData")
 
-
-# run the shiny app #####
-
-run_brave <- function(url) system(paste("brave", url, "&"))
-run_floorp <- function(url) system(paste("floorp", url, "&"))
-run_taxonomy("taxonomy.csv", 
-             root = "Lebewesen",
-             expand_ranks = c("Domäne", "Reich", "Gattung", "Art"),
-             image_size = "250",
-             launch_browser = run_floorp)
