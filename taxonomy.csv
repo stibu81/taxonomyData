@@ -1327,7 +1327,7 @@ Cucujoidea,Stäublingskäfer,Endomychidae,Familie,,TRUE,,https://upload.wikimedi
 Stäublingskäfer,Scharlachroter Stäublingskäfer,Endomychus coccineus,Art,,TRUE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Endomychus_coccineus_couple.jpg/120px-Endomychus_coccineus_couple.jpg
 Stäublingskäfer,Kreuzbinden-Pilzkäfer,Mycetina cruciata,Art,,TRUE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Mycetina_cruciata_natur.jpg/120px-Mycetina_cruciata_natur.jpg
 Stäublingskäfer,Behaarter Stäublingskäfer,Mycetaea subterranea,Art,,TRUE,FALSE,https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mycetaea_subterranea.jpg/500px-Mycetaea_subterranea.jpg
-Cucujiformia,Tenebrionoidea,Tenebrionoidea,Überfamilie,,TRUE,,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Synchroa_punctata_larva.jpg/120px-Synchroa_punctata_larva.jpg
+Cucujiformia,Tenebrionoidea,Tenebrionoidea,Überfamilie,,TRUE,TRUE,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Synchroa_punctata_larva.jpg/120px-Synchroa_punctata_larva.jpg
 Tenebrionoidea,Fächerkäfer,Ripiphoridae,Familie,,,,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Rhipiphorus_diadasiae_male.jpg/120px-Rhipiphorus_diadasiae_male.jpg
 Fächerkäfer,Ptilophorus dufouri,Ptilophorus dufouri,Art,,FALSE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Ptilophorus_dufouri.JPG/120px-Ptilophorus_dufouri.JPG
 Tenebrionoidea,Ölkäfer,Meloidae,Familie,,TRUE,,https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Meloe_proscarabaeus0.jpg/120px-Meloe_proscarabaeus0.jpg
@@ -1357,6 +1357,10 @@ Schwarzkäfer,Gemeiner Staubkäfer,Opatrum sabulosum,Art,,TRUE,FALSE,https://upl
 Schwarzkäfer,Grosser Totenkäfer,Blaps mortisaga,Art,,FALSE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Blaps_fg01.jpg/120px-Blaps_fg01.jpg
 Schwarzkäfer,Mehlkäfer,Tenebrio molitor,Art,,TRUE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Tenebrio_molitor_MHNT.jpg/120px-Tenebrio_molitor_MHNT.jpg
 Schwarzkäfer,Gemeiner Wollkäfer,Lagria hirta,Art,,TRUE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Kaefer-JR-T3-I215-2024-07-06.jpg/120px-Kaefer-JR-T3-I215-2024-07-06.jpg
+Tenebrionoidea,Blütenmulmkäfer,Anthicidae,Familie,,TRUE,TRUE,https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Notoxus.monoceros.Reitter.jpg/120px-Notoxus.monoceros.Reitter.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Blütenmulmkäfer,Rotflecken-Blütenmulmkäfer,Anthicus antherinus,Art,,TRUE,TRUE,https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Anthicus-antherinus-01-fws.jpg/120px-Anthicus-antherinus-01-fws.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Blütenmulmkäfer,Gemeiner Einhornkäfer,Notoxus monoceros,Art,,FALSE,FALSE,https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Notoxus_monoceros%2C_Newborough_Warren%2C_North_Wales%2C_Sept_2015_%2821135695808%29.jpg/120px-Notoxus_monoceros%2C_Newborough_Warren%2C_North_Wales%2C_Sept_2015_%2821135695808%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Blütenmulmkäfer,Ameisen-Blütenmulmkäfer,Anthelephila pedestris,Art,,FALSE,FALSE,https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Formicomus_pedestris_%28Rossi%2C_1790%29_%2819990582415%29.png/500px-Formicomus_pedestris_%28Rossi%2C_1790%29_%2819990582415%29.png
 Cucujiformia,Blattkäferartige,Chrysomeloidea,Überfamilie,,TRUE,TRUE,https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Colorado_potato_beetle.jpg/120px-Colorado_potato_beetle.jpg
 Blattkäferartige,Bockkäfer,Cerambycidae,Familie,,TRUE,TRUE,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Moschusbockm%C3%A4nnchen.jpg/120px-Moschusbockm%C3%A4nnchen.jpg
 Bockkäfer,Cerambycinae,Cerambycinae,Unterfamilie,,TRUE,,https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/ClytusArietis2.jpg/120px-ClytusArietis2.jpg
@@ -2599,19 +2603,19 @@ Lausfliegen,Schaflausfliege,Melophagus ovinus,Art,,FALSE,FALSE,https://upload.wi
 Lausfliegen,Taubenlausfliege,Pseudolynchia canariensis,Art,,FALSE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Pigeon_louse_fly.jpg/120px-Pigeon_louse_fly.jpg
 Calyptratae,Fledermausfliegen,Nycteribiidae,Familie,,,,https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Fledermausfliege.gif/120px-Fledermausfliege.gif
 Fledermausfliegen,Basilia,Basilia,Gattung,,FALSE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Basilia_nana_Theodor_%26_Moscona_1954_%E2%99%80_adult.jpg/120px-Basilia_nana_Theodor_%26_Moscona_1954_%E2%99%80_adult.jpg
-Sechsfüsser,Sackkiefler,Entognatha,Klasse,,TRUE,,https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Protura_specimen_%28Acerentomon_species%29_micrograph.jpg/120px-Protura_specimen_%28Acerentomon_species%29_micrograph.jpg
+Sechsfüsser,Sackkiefler,Entognatha,Klasse,,TRUE,TRUE,https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Protura_specimen_%28Acerentomon_species%29_micrograph.jpg/120px-Protura_specimen_%28Acerentomon_species%29_micrograph.jpg
 Sackkiefler,Doppelschwänze,Diplura,Ordnung,,,,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Diplura.jpg/120px-Diplura.jpg
 Doppelschwänze,Campodea fragilis,Campodea fragilis,Art,,FALSE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Campodea_fragilis_01.JPG/120px-Campodea_fragilis_01.JPG
 Doppelschwänze,Gollumjapyx smeagol,Gollumjapyx smeagol,Art,,FALSE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Golliumjapyx_smeagol.jpg/120px-Golliumjapyx_smeagol.jpg
 Doppelschwänze,Dipljapyx humberti,Dipljapyx humberti,Art,,FALSE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Dipljapyx_humberti.jpg/120px-Dipljapyx_humberti.jpg
 Sackkiefler,Beintastler,Protura,Ordnung,,,,https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Protura_%28Acerentomon_species%29_micrograph.jpg/120px-Protura_%28Acerentomon_species%29_micrograph.jpg
 Beintastler,Eosentomon vermiforme,Eosentomon vermiforme,Art,,FALSE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Eosentomon_vermiforme_%28YPM_IZ_098962%29.jpeg/120px-Eosentomon_vermiforme_%28YPM_IZ_098962%29.jpeg
-Sackkiefler,Springschwänze,Collembola,Ordnung,,TRUE,,https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Isotomurus_palustris.jpg/120px-Isotomurus_palustris.jpg
-Springschwänze,Kugelspringer,Symphypleona,Unterordnung,,TRUE,,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Dark.round.springtail.1.jpg/120px-Dark.round.springtail.1.jpg
+Sackkiefler,Springschwänze,Collembola,Ordnung,,TRUE,TRUE,https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Isotomurus_palustris.jpg/120px-Isotomurus_palustris.jpg
+Springschwänze,Kugelspringer,Symphypleona,Unterordnung,,TRUE,TRUE,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Dark.round.springtail.1.jpg/120px-Dark.round.springtail.1.jpg
 Kugelspringer,Dunkelbrauner Kugelspringer,Allacma fusca,Art,,TRUE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Dark.round.springtail.1.jpg/120px-Dark.round.springtail.1.jpg
 Kugelspringer,Gartenspringschwanz,Bourletiella hortensis,Art,,TRUE,FALSE,https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Bourletiella_hortensis_%287413368074%29.jpg/120px-Bourletiella_hortensis_%287413368074%29.jpg
 Kugelspringer,Luzernefloh,Sminthurus viridis,Art,,FALSE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Sminthurus_viridis.JPG/120px-Sminthurus_viridis.JPG
-Kugelspringer,Bunter Kugelspringer,Dicyrtomina ornata,Art,,TRUE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Dicyrtomina_ornata_56325607.jpg/120px-Dicyrtomina_ornata_56325607.jpg
+Kugelspringer,Bunter Kugelspringer,Dicyrtomina ornata,Art,,TRUE,TRUE,https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Dicyrtomina_ornata_56325607.jpg/120px-Dicyrtomina_ornata_56325607.jpg
 Springschwänze,Neelipleona,Neelipleona,Unterordnung,,,,https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Neelus_murinus_%2814048834018%29.jpg/120px-Neelus_murinus_%2814048834018%29.jpg
 Neelipleona,Megalothorax sanctistephani,Megalothorax sanctistephani,Art,,FALSE,FALSE,https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Megalothorax_sanctistephani.jpg/120px-Megalothorax_sanctistephani.jpg
 Springschwänze,Entomobryomorpha,Entomobryomorpha,Unterordnung,,TRUE,,https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Tomocerus.vulgaris.jpg/120px-Tomocerus.vulgaris.jpg
