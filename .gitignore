@@ -3,6 +3,9 @@
 .RData
 .Ruserdata
 
+# ignore libreoffice lockfiles
+*.csv#
+
 # don't commit the contact and inat data
 contact
 inat
